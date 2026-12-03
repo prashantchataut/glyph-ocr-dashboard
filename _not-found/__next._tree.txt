@@ -1,5 +1,4 @@
-:HL["/glyph-ocr-dashboard/_next/static/chunks/0-6qtfyalz3-i.css","style"]
-:HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;800&display=swap","style"]
+:HL["/glyph-ocr-dashboard/_next/static/chunks/4557-_cwyockq.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"4iQnKkXbG4BlBGwe4aA3Q","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"VNbJEIoiGM6aoUewxxSHd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
