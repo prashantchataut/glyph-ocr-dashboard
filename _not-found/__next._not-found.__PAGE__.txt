@@ -1,28 +1,31 @@
 1:"$Sreact.fragment"
-2:"/glyph-ocr-dashboard/_next/static/chunks/3qfy96eoyh-ek.js"
-3:I[39756,["$2"],"default"]
-4:"/glyph-ocr-dashboard/_next/static/chunks/02c7pwncaxq6m.js"
-5:I[58298,["$2","$4"],"default"]
-6:I[37457,["$2"],"default"]
-d:I[97367,["$2"],"OutletBoundary"]
-e:"$Sreact.suspense"
-11:"ViewportBoundary"
+2:"/glyph-ocr-dashboard/_next/static/chunks/08mika-44sn50.js"
+3:I[22016,["$2"],""]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
 12:I[97367,["$2"],"$11"]
-13:"MetadataBoundary"
-14:I[97367,["$2"],"$13"]
-:HL["/glyph-ocr-dashboard/_next/static/chunks/1yurwm0g8xi1z.css","style"]
-8:X
-b:X
-b:C
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
-9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/glyph-ocr-dashboard/_next/static/chunks/1yurwm0g8xi1z.css","precedence":"next"}],["$","script","script-0",{"src":"/glyph-ocr-dashboard/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/glyph-ocr-dashboard/_next/static/chunks/02c7pwncaxq6m.js","async":true}]],"template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Glyph — compact OCR, under 80 MB"}],["$","meta","1",{"name":"description","content":"Training progress, metrics and model internals for Glyph, the lab's sub-80 MB OCR model."}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"or9wBoNWZXPyt30HbjCVB"}
-f:null
-8:300
-17:true
-8:C
-16:0
-a:"$undefined"
-7:"$undefined"
-15:"$undefined"
-10:"$undefined"
+:HL["/glyph-ocr-dashboard/_next/static/chunks/0-6qtfyalz3-i.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;800&display=swap","style"]
+7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],"$Lc"],null,"$Ld"]}],"p":"$@e","v":null,"s":"$7"}}]]
+8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/glyph-ocr-dashboard/_next/static/chunks/0-6qtfyalz3-i.css","precedence":"next"}],["$","script","script-0",{"src":"/glyph-ocr-dashboard/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"ne","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;800&display=swap"}]]}],["$","body",null,{"className":"antialiased","children":[["$","header",null,{"className":"sticky top-0 z-40 border-b border-white/5 bg-ink/80 backdrop-blur","children":["$","div",null,{"className":"mx-auto flex max-w-6xl items-center justify-between px-5 py-3","children":[["$","$L3",null,{"href":"/","className":"flex items-baseline gap-2","children":[["$","span",null,{"className":"deva text-2xl font-extrabold text-crimson leading-none","children":"ग्लिफ"}],["$","span",null,{"className":"text-sm font-semibold tracking-wide text-white","children":"Glyph"}],["$","span",null,{"className":"pill ml-1","children":"NE"}]]}],["$","nav",null,{"className":"flex items-center gap-1 text-sm","children":[[["$","$L3","/",{"href":"/","className":"rounded-md px-3 py-1.5 text-slate-300 hover:bg-white/5 hover:text-white","children":"Overview"}],["$","$L3","/playground/",{"href":"/playground/","className":"rounded-md px-3 py-1.5 text-slate-300 hover:bg-white/5 hover:text-white","children":"Playground"}],["$","$L3","/progress/",{"href":"/progress/","className":"rounded-md px-3 py-1.5 text-slate-300 hover:bg-white/5 hover:text-white","children":"Training"}],["$","$L3","/method/",{"href":"/method/","className":"rounded-md px-3 py-1.5 text-slate-300 hover:bg-white/5 hover:text-white","children":"Method"}]],["$","a",null,{"href":"https://github.com/prashantchataut/glyph-ocr-dashboard","className":"ml-2 hidden rounded-md border border-white/10 px-3 py-1.5 text-slate-300 hover:bg-white/5 sm:block","children":"GitHub"}]]}]]}]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"mt-24 border-t border-white/5 py-10 text-sm text-slate-500","children":["$","div",null,{"className":"mx-auto flex max-w-6xl flex-col gap-2 px-5 sm:flex-row sm:justify-between","children":[["$","p",null,{"children":[["$","span",null,{"className":"deva text-slate-300","children":"ग्लिफ"}]," Glyph NE · research preview · runs entirely on your device"]}],["$","p",null,{"children":["Competitor figures are quoted from their own model cards; Glyph figures come from ",["$","$L3",null,{"className":"underline","href":"/progress/","children":"training runs"}]," only."]}]]}]}]]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":["$L13",null]}],null]}],"p":"$@14","v":null,"s":"$7"}},"a":"$@15","u":"$@16","b":"4iQnKkXbG4BlBGwe4aA3Q"}
+17:I[97367,["$2"],"OutletBoundary"]
+18:"$Sreact.suspense"
+c:["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:1:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]
+d:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+13:["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Glyph · Nepali OCR that runs in your browser"}],["$","meta","1",{"name":"description","content":"Open, on-device OCR specialised for Nepali: Devanagari print, handwriting and numerals. Trained with recursive self-improvement and reinforcement learning."}]]}]}]
+7:300
+19:null
+16:true
+7:C
+15:0
+9:"$undefined"
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"
