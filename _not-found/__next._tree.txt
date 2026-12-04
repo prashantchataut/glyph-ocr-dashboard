@@ -1,4 +1,4 @@
-:HL["/glyph-ocr-dashboard/_next/static/chunks/3ssbsz20myye4.css","style"]
+:HL["/glyph-ocr-dashboard/_next/static/chunks/02n3dki-ukras.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"QTPWrAVhD-Br6KC7OqH3O","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"h2f7PjMPbX1L0R_rXOPCW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

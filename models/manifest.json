@@ -15,10 +15,24 @@
    "size_mb": 8.9
   },
   {
+   "name": "glyph-ne-s-n005.int8.onnx",
+   "label": "glyph-ne-s-n005",
+   "model": "glyph-ne-s-n005.int8.onnx",
+   "charset": "charset-n005.json",
+   "size_mb": 8.9
+  },
+  {
    "name": "glyph-ne-xs-n001.int8.onnx",
    "label": "glyph-ne-xs-n001",
    "model": "glyph-ne-xs-n001.int8.onnx",
    "charset": "charset-n001.json",
+   "size_mb": 4.2
+  },
+  {
+   "name": "glyph-ne-xs-n006.int8.onnx",
+   "label": "glyph-ne-xs-n006",
+   "model": "glyph-ne-xs-n006.int8.onnx",
+   "charset": "charset-n006.json",
    "size_mb": 4.2
   }
  ]
