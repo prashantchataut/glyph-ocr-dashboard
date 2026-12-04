@@ -1,3 +1,25 @@
 {
- "models": []
+ "models": [
+  {
+   "name": "glyph-ne-s-n003.int8.onnx",
+   "label": "glyph-ne-s-n003",
+   "model": "glyph-ne-s-n003.int8.onnx",
+   "charset": "charset-n003.json",
+   "size_mb": 8.9
+  },
+  {
+   "name": "glyph-ne-s-n004.int8.onnx",
+   "label": "glyph-ne-s-n004",
+   "model": "glyph-ne-s-n004.int8.onnx",
+   "charset": "charset-n004.json",
+   "size_mb": 8.9
+  },
+  {
+   "name": "glyph-ne-xs-n001.int8.onnx",
+   "label": "glyph-ne-xs-n001",
+   "model": "glyph-ne-xs-n001.int8.onnx",
+   "charset": "charset-n001.json",
+   "size_mb": 4.2
+  }
+ ]
 }
