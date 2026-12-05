@@ -1,53 +1,36 @@
 {
  "models": [
   {
-   "name": "glyph-ne-s-n003.int8.onnx",
-   "label": "glyph-ne-s-n003",
-   "model": "glyph-ne-s-n003.int8.onnx",
-   "charset": "charset-n003.json",
-   "size_mb": 8.9
+   "id": "spark",
+   "name": "Glyph Spark",
+   "model": "glyph-spark.int8.onnx",
+   "charset": "charset-spark.json",
+   "size_mb": 4.2,
+   "lexicon": false
   },
   {
-   "name": "glyph-ne-s-n004.int8.onnx",
-   "label": "glyph-ne-s-n004",
-   "model": "glyph-ne-s-n004.int8.onnx",
-   "charset": "charset-n004.json",
-   "size_mb": 8.9
+   "id": "core",
+   "name": "Glyph Core",
+   "model": "glyph-core.int8.onnx",
+   "charset": "charset-core.json",
+   "size_mb": 8.9,
+   "lexicon": false
   },
   {
-   "name": "glyph-ne-s-n005.int8.onnx",
-   "label": "glyph-ne-s-n005",
-   "model": "glyph-ne-s-n005.int8.onnx",
-   "charset": "charset-n005.json",
-   "size_mb": 8.9
+   "id": "page",
+   "name": "Glyph Page",
+   "model": "glyph-page.int8.onnx",
+   "charset": "charset-page.json",
+   "size_mb": 8.9,
+   "lexicon": false
   },
   {
-   "name": "glyph-ne-s-n007.int8.onnx",
-   "label": "glyph-ne-s-n007",
-   "model": "glyph-ne-s-n007.int8.onnx",
-   "charset": "charset-n007.json",
-   "size_mb": 8.9
-  },
-  {
-   "name": "glyph-ne-xs-n001.int8.onnx",
-   "label": "glyph-ne-xs-n001",
-   "model": "glyph-ne-xs-n001.int8.onnx",
-   "charset": "charset-n001.json",
-   "size_mb": 4.2
-  },
-  {
-   "name": "glyph-ne-xs-n006.int8.onnx",
-   "label": "glyph-ne-xs-n006",
-   "model": "glyph-ne-xs-n006.int8.onnx",
-   "charset": "charset-n006.json",
-   "size_mb": 4.2
-  },
-  {
-   "name": "glyph-ne-xs-n008.int8.onnx",
-   "label": "glyph-ne-xs-n008",
-   "model": "glyph-ne-xs-n008.int8.onnx",
-   "charset": "charset-n008.json",
-   "size_mb": 4.2
+   "id": "scribe",
+   "name": "Glyph Scribe",
+   "model": "glyph-core.int8.onnx",
+   "charset": "charset-core.json",
+   "size_mb": 9.9,
+   "lexicon": true
   }
  ]
 }
