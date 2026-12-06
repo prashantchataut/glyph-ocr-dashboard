@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Glyph OCR">
+  <rect width="64" height="64" rx="14" fill="#141412"/>
+  <path d="M10 22V14a4 4 0 0 1 4-4h8M42 10h8a4 4 0 0 1 4 4v8M54 42v8a4 4 0 0 1-4 4h-8M22 54h-8a4 4 0 0 1-4-4v-8" fill="none" stroke="#b3162b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M17 23h30" stroke="#b3162b" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="29" cy="34" r="7.5" fill="none" stroke="#eeece4" stroke-width="4.5"/>
+  <path d="M37.5 23v18.5c0 5.2-3.2 8.5-9.5 8.5" fill="none" stroke="#eeece4" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
