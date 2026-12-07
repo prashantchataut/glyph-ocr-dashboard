@@ -27,8 +27,8 @@
   {
    "id": "scribe",
    "name": "Glyph Scribe",
-   "model": "glyph-scribe.int8.onnx",
-   "charset": "charset-scribe.json",
+   "model": "glyph-core.int8.onnx",
+   "charset": "charset-core.json",
    "size_mb": 9.9,
    "lexicon": true
   }
