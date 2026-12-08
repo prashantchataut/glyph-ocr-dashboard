@@ -1,5 +1,5 @@
-:HL["/glyph-ocr-dashboard/_next/static/chunks/111xww4toi4ft.css","style"]
+:HL["/glyph-ocr-dashboard/_next/static/chunks/44hxflzmspp-u.css","style"]
 :HL["/glyph-ocr-dashboard/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/glyph-ocr-dashboard/_next/static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"rKTgo49GuS0auoE0e3YZd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dc7QmT3iMolAvb-2fwDuV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
