@@ -34,12 +34,12 @@
   },
   {
    "id": "latest",
-   "name": "Glyph n017 (champion)",
+   "name": "Glyph n020 (champion)",
    "model": "glyph-latest.int8.onnx",
    "charset": "charset-latest.json",
-   "size_mb": 8.86,
+   "size_mb": 8.88,
    "lexicon": false,
-   "run": "n017"
+   "run": "n020"
   }
  ]
 }
