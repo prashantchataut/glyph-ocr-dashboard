@@ -31,6 +31,15 @@
    "charset": "charset-core.json",
    "size_mb": 9.9,
    "lexicon": true
+  },
+  {
+   "id": "latest",
+   "name": "Glyph n017 (champion)",
+   "model": "glyph-latest.int8.onnx",
+   "charset": "charset-latest.json",
+   "size_mb": 8.86,
+   "lexicon": false,
+   "run": "n017"
   }
  ]
 }
